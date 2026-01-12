@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213522125548",
+    "project_id": "manovishleshan-70dde",
+    "storage_bucket": "manovishleshan-70dde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213522125548:android:b52b33317eef2453e04bc9",
+        "android_client_info": {
+          "package_name": "com.example.mental_health_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOpbSeDplR-mJ1iGx28POx356xbnP3-98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
